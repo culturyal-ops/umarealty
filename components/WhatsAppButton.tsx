@@ -3,7 +3,7 @@
 import { useState, useEffect } from 'react';
 import { ArrowUp } from 'lucide-react';
 
-const WA_URL = `https://wa.me/919945453605?text=${encodeURIComponent('Hello Akshathaa Ventures, I would like to know more about your properties. Please share details.')}`;
+const WA_URL = `https://wa.me/919844137927?text=${encodeURIComponent('Hello Uma Realty, I would like to know more about your properties. Please share details.')}`;
 
 export default function WhatsAppButton() {
   const [showScroll, setShowScroll] = useState(false);

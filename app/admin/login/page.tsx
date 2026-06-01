@@ -51,7 +51,7 @@ export default function AdminLoginPage() {
               value={email}
               onChange={(e) => setEmail(e.target.value)}
               className="w-full px-4 py-4 bg-[#EDE8DC] border border-[#BFA16A] border-opacity-30 focus:outline-none focus:border-[#BFA16A]"
-              placeholder="admin@akshathaaventures.com"
+              placeholder="admin@umarealty.com"
             />
           </div>
 

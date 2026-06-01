@@ -51,7 +51,7 @@ export default function PropertyDetailPage() {
   }
 
   const whatsappMsg = encodeURIComponent(`Hi, I am interested in ${property.title} at ${property.location}`);
-  const whatsappUrl = `https://wa.me/919876543210?text=${whatsappMsg}`;
+  const whatsappUrl = `https://wa.me/919844137927?text=${whatsappMsg}`;
   const images = property.images || [];
 
   return (
@@ -202,10 +202,10 @@ export default function PropertyDetailPage() {
                     <a href={whatsappUrl} target="_blank" rel="noopener noreferrer" className="btn btn-primary" style={{ justifyContent: 'center', display: 'flex', alignItems: 'center', gap: 8 }}>
                       <MessageCircle size={16} strokeWidth={1.5} /><span>WhatsApp</span>
                     </a>
-                    <a href="tel:+919876543210" className="btn btn-gold-outline" style={{ justifyContent: 'center', display: 'flex', alignItems: 'center', gap: 8 }}>
+                    <a href="tel:+919844137927" className="btn btn-gold-outline" style={{ justifyContent: 'center', display: 'flex', alignItems: 'center', gap: 8 }}>
                       <Phone size={16} strokeWidth={1.5} /><span>Call Now</span>
                     </a>
-                    <a href="mailto:info@akshathaaventures.com" style={{ display: 'flex', alignItems: 'center', justifyContent: 'center', gap: 8, padding: '14px 24px', border: '1px solid rgba(247,244,238,0.15)', color: 'rgba(247,244,238,0.6)', fontSize: 12, fontWeight: 600, letterSpacing: '0.15em', textTransform: 'uppercase', textDecoration: 'none', transition: 'all 0.3s' }}
+                    <a href="mailto:rahul@umarealty.com" style={{ display: 'flex', alignItems: 'center', justifyContent: 'center', gap: 8, padding: '14px 24px', border: '1px solid rgba(247,244,238,0.15)', color: 'rgba(247,244,238,0.6)', fontSize: 12, fontWeight: 600, letterSpacing: '0.15em', textTransform: 'uppercase', textDecoration: 'none', transition: 'all 0.3s' }}
                       onMouseEnter={e => { e.currentTarget.style.color = 'white'; e.currentTarget.style.borderColor = 'rgba(247,244,238,0.4)'; }}
                       onMouseLeave={e => { e.currentTarget.style.color = 'rgba(247,244,238,0.6)'; e.currentTarget.style.borderColor = 'rgba(247,244,238,0.15)'; }}>
                       <Mail size={15} strokeWidth={1.5} /><span>Email Us</span>
@@ -215,13 +215,13 @@ export default function PropertyDetailPage() {
                 <div style={{ background: 'var(--cream-dark)', padding: 24 }}>
                   <p className="section-label" style={{ marginBottom: 16 }}>Contact Details</p>
                   <div style={{ display: 'flex', flexDirection: 'column', gap: 12 }}>
-                    <a href="tel:+919876543210" style={{ display: 'flex', alignItems: 'center', gap: 10, fontSize: 14, color: 'var(--slate)', textDecoration: 'none', transition: 'color 0.2s' }}
+                    <a href="tel:+919844137927" style={{ display: 'flex', alignItems: 'center', gap: 10, fontSize: 14, color: 'var(--slate)', textDecoration: 'none', transition: 'color 0.2s' }}
                       onMouseEnter={e => (e.currentTarget.style.color = 'var(--gold)')} onMouseLeave={e => (e.currentTarget.style.color = 'var(--slate)')}>
-                      <Phone size={14} strokeWidth={1.5} style={{ color: 'var(--gold)', flexShrink: 0 }} />+91 98765 43210
+                      <Phone size={14} strokeWidth={1.5} style={{ color: 'var(--gold)', flexShrink: 0 }} />+91 98441 37927
                     </a>
-                    <a href="mailto:info@akshathaaventures.com" style={{ display: 'flex', alignItems: 'center', gap: 10, fontSize: 14, color: 'var(--slate)', textDecoration: 'none', transition: 'color 0.2s' }}
+                    <a href="mailto:rahul@umarealty.com" style={{ display: 'flex', alignItems: 'center', gap: 10, fontSize: 14, color: 'var(--slate)', textDecoration: 'none', transition: 'color 0.2s' }}
                       onMouseEnter={e => (e.currentTarget.style.color = 'var(--gold)')} onMouseLeave={e => (e.currentTarget.style.color = 'var(--slate)')}>
-                      <Mail size={14} strokeWidth={1.5} style={{ color: 'var(--gold)', flexShrink: 0 }} />info@akshathaaventures.com
+                      <Mail size={14} strokeWidth={1.5} style={{ color: 'var(--gold)', flexShrink: 0 }} />rahul@umarealty.com
                     </a>
                   </div>
                 </div>

@@ -30,7 +30,7 @@ const PH_PROPS = [
   { id:'6', title:'Purva Atmosphere', location:'Hebbal', price:16500000, bhk:3, area_sqft:2100, type:'penthouse', is_featured:true, status:'available' },
 ];
 const TESTIMONIALS = [
-  { quote:'Akshathaa Ventures delivered an experience that matched the quality of the property itself. Truly exceptional service from start to finish.', name:'Priya Sharma', role:'Homeowner, Koramangala', initial:'P' },
+  { quote:'Uma Realty delivered an experience that matched the quality of the property itself. Truly exceptional service from start to finish.', name:'Priya Sharma', role:'Homeowner, Koramangala', initial:'P' },
   { quote:'From the first consultation to handing over the keys, every step was handled with professionalism and genuine care. Highly recommended.', name:'Rajesh Nair', role:'Investor, Whitefield', initial:'R' },
 ];
 const STATS = [

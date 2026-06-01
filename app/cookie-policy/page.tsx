@@ -1,8 +1,8 @@
 ﻿import Link from 'next/link';
 
 export const metadata = {
-  title: 'Cookie Policy | Akshathaa Ventures',
-  description: 'Cookie Policy for Akshathaa Ventures.',
+  title: 'Cookie Policy | Uma Realty',
+  description: 'Cookie Policy for Uma Realty.',
 };
 
 const S: React.CSSProperties = { fontFamily: 'var(--font-heading)' };
@@ -31,7 +31,7 @@ export default function CookiePolicyPage() {
 
           <div>
             <p style={{ ...B, fontSize: 16, lineHeight: 1.8, color: 'var(--slate)' }}>
-              This Cookie Policy explains how Akshathaa Ventures uses cookies and similar technologies when you visit our website. It describes what these technologies are, why we use them, and your options for controlling them.
+              This Cookie Policy explains how Uma Realty uses cookies and similar technologies when you visit our website. It describes what these technologies are, why we use them, and your options for controlling them.
             </p>
           </div>
 
@@ -58,7 +58,7 @@ export default function CookiePolicyPage() {
             },
             {
               title: '6. Contact Us',
-              body: `If you have questions about our use of cookies, please contact us at:\n\nAkshathaa Ventures\nBangalore, Karnataka, India\nEmail: info@akshathaaventures.com\nPhone: +91 98765 43210`,
+              body: `If you have questions about our use of cookies, please contact us at:\n\nUma Realty\nNo 570, Penthouse, Koramangala 3 Block, Bengaluru - 560034\nEmail: rahul@umarealty.com\nPhone: +91 98441 37927`,
             },
           ].map(section => (
             <div key={section.title}>

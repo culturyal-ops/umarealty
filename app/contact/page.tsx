@@ -52,7 +52,7 @@ export default function ContactPage() {
           <AnimateIn direction="up" delay={0.1}>
             <div style={{ display: 'flex', alignItems: 'center', gap: 12, marginBottom: 28 }}>
               <span style={{ display: 'block', width: 32, height: 1, background: 'var(--gold)' }} />
-              <span style={{ ...B, fontSize: 11, fontWeight: 600, letterSpacing: '0.22em', textTransform: 'uppercase', color: 'var(--gold)' }}>Akshathaa Ventures</span>
+              <span style={{ ...B, fontSize: 11, fontWeight: 600, letterSpacing: '0.22em', textTransform: 'uppercase', color: 'var(--gold)' }}>Uma Realty</span>
             </div>
           </AnimateIn>
           <AnimateIn direction="up" delay={0.2}>
@@ -70,14 +70,14 @@ export default function ContactPage() {
           </AnimateIn>
           <AnimateIn direction="up" delay={0.5}>
             <div style={{ display: 'flex', gap: 12, flexWrap: 'wrap' }}>
-              <a href="tel:+919876543210" className="btn btn-gold" style={{ ...B }}><Phone size={14} strokeWidth={2} /> Call Now</a>
-              <a href="https://wa.me/919876543210" target="_blank" rel="noopener noreferrer" className="btn btn-outline-light" style={{ ...B }}><MessageCircle size={14} strokeWidth={1.5} /> WhatsApp</a>
+              <a href="tel:+919844137927" className="btn btn-gold" style={{ ...B }}><Phone size={14} strokeWidth={2} /> Call Now</a>
+              <a href="https://wa.me/919844137927" target="_blank" rel="noopener noreferrer" className="btn btn-outline-light" style={{ ...B }}><MessageCircle size={14} strokeWidth={1.5} /> WhatsApp</a>
             </div>
           </AnimateIn>
           <AnimateIn direction="none" delay={0.8}>
             <div style={{ display: 'flex', alignItems: 'center', gap: 20, marginTop: 56 }}>
               <div style={{ width: 1, height: 28, background: 'rgba(255,255,255,0.12)' }} />
-              <span style={{ ...B, fontSize: 12, color: 'rgba(255,255,255,0.38)', letterSpacing: '0.06em' }}>500+ properties sold &nbsp;·&nbsp; 10+ years in Bangalore &nbsp;·&nbsp; 1,000+ families served</span>
+              <span style={{ ...B, fontSize: 12, color: 'rgba(248,245,240,0.38)', letterSpacing: '0.06em' }}>500+ properties sold &nbsp;·&nbsp; 10+ years in Bangalore &nbsp;·&nbsp; 1,000+ families served</span>
             </div>
           </AnimateIn>
         </div>
@@ -141,9 +141,9 @@ export default function ContactPage() {
               <p style={{ ...B, fontSize: 13, color: 'rgba(248,245,240,0.4)', lineHeight: 1.65, marginBottom: 36 }}>Reach us through any of these channels.</p>
               <div style={{ display: 'flex', flexDirection: 'column' }}>
                 {([
-                  { Icon: Phone,  label: 'Phone',  value: '+91 98765 43210',            sub: 'Mon–Sat, 9 AM – 7 PM',      href: 'tel:+919876543210' },
-                  { Icon: Mail,   label: 'Email',  value: 'info@akshathaaventures.com', sub: 'We respond within 24 hours', href: 'mailto:info@akshathaaventures.com' },
-                  { Icon: MapPin, label: 'Office', value: 'Bangalore, Karnataka',        sub: 'India',                     href: undefined },
+                  { Icon: Phone,  label: 'Phone',  value: '+91 98441 37927',      sub: 'Mon–Sat, 9 AM – 7 PM',      href: 'tel:+919844137927' },
+                  { Icon: Mail,   label: 'Email',  value: 'rahul@umarealty.com',   sub: 'We respond within 24 hours', href: 'mailto:rahul@umarealty.com' },
+                  { Icon: MapPin, label: 'Office', value: 'No 570, Penthouse, Koramangala 3 Block', sub: 'Bengaluru - 560034', href: undefined },
                   { Icon: Clock,  label: 'Hours',  value: 'Mon – Sat',                   sub: '9:00 AM – 7:00 PM',         href: undefined },
                 ] as const).map(({ Icon, label, value, sub, href }, i, arr) => (
                   <div key={label} style={{ display: 'flex', gap: 16, padding: '20px 0', borderBottom: i < arr.length - 1 ? '1px solid rgba(248,245,240,0.07)' : 'none' }}>
@@ -177,7 +177,7 @@ export default function ContactPage() {
             </div>
             <h2 style={{ ...S, fontSize: 'clamp(28px, 3.5vw, 42px)', fontWeight: 400, color: 'var(--cream)', marginBottom: 16, letterSpacing: '-0.02em' }}>Prefer WhatsApp?</h2>
             <p style={{ ...B, fontSize: 15, color: 'rgba(248,245,240,0.45)', lineHeight: 1.75, marginBottom: 40 }}>Get instant responses for quick queries and property information.</p>
-            <a href="https://wa.me/919876543210" target="_blank" rel="noopener noreferrer" className="btn btn-gold" style={{ ...B }}><MessageCircle size={15} strokeWidth={1.5} /> Chat on WhatsApp</a>
+            <a href="https://wa.me/919844137927" target="_blank" rel="noopener noreferrer" className="btn btn-gold" style={{ ...B }}><MessageCircle size={15} strokeWidth={1.5} /> Chat on WhatsApp</a>
           </AnimateIn>
         </div>
       </section>

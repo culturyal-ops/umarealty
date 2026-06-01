@@ -67,7 +67,7 @@ export default function Navbar() {
               transition: 'color 0.4s ease',
               textShadow: solid ? 'none' : '0 2px 12px rgba(0,0,0,0.4)',
             }}>
-              Akshathaa
+              Uma
             </span>
             <span style={{
               fontFamily: 'var(--font-body)',
@@ -77,7 +77,7 @@ export default function Navbar() {
               textTransform: 'uppercase',
               color: 'var(--gold)',
             }}>
-              Ventures
+              Realty
             </span>
           </Link>
 
@@ -162,7 +162,7 @@ export default function Navbar() {
             {/* Overlay top bar */}
             <div style={{ height: 72, display: 'flex', alignItems: 'center', justifyContent: 'space-between', padding: '0 clamp(16px, 4vw, 32px)' }}>
               <span style={{ fontFamily: 'var(--font-heading)', fontSize: 20, fontWeight: 500, color: 'var(--cream)' }}>
-                Akshathaa <span style={{ color: 'var(--gold)' }}>Ventures</span>
+                Uma <span style={{ color: 'var(--gold)' }}>Realty</span>
               </span>
               <button onClick={() => setOpen(false)} aria-label="Close menu" style={{ background: 'none', border: 'none', color: 'rgba(248,245,240,0.6)', padding: 4, cursor: 'pointer' }}>
                 <X size={24} strokeWidth={1.5} />

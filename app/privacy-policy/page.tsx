@@ -1,8 +1,8 @@
 ﻿import Link from 'next/link';
 
 export const metadata = {
-  title: 'Privacy Policy | Akshathaa Ventures',
-  description: 'Privacy Policy for Akshathaa Ventures.',
+  title: 'Privacy Policy | Uma Realty',
+  description: 'Privacy Policy for Uma Realty.',
 };
 
 const S: React.CSSProperties = { fontFamily: 'var(--font-heading)' };
@@ -31,7 +31,7 @@ export default function PrivacyPolicyPage() {
 
           <div>
             <p style={{ ...B, fontSize: 16, lineHeight: 1.8, color: 'var(--slate)' }}>
-              Akshathaa Ventures ("we", "us", or "our") is committed to protecting your personal information. This policy explains what data we collect, how we use it, and your rights in relation to it.
+              Uma Realty ("we", "us", or "our") is committed to protecting your personal information. This policy explains what data we collect, how we use it, and your rights in relation to it.
             </p>
           </div>
 
@@ -54,7 +54,7 @@ export default function PrivacyPolicyPage() {
             },
             {
               title: '5. Your Rights',
-              body: `You have the right to access the personal information we hold about you, request corrections, or ask us to delete it. You may also withdraw consent for marketing communications at any time by contacting us directly.\n\nTo exercise any of these rights, please email us at info@akshathaaventures.com.`,
+              body: `If you have any questions about this policy or how we handle your data, please contact us at:\n\nUma Realty\nNo 570, Penthouse, Koramangala 3 Block, Bengaluru - 560034\nEmail: rahul@umarealty.com\nPhone: +91 98441 37927\n\nTo exercise any of these rights, please email us at rahul@umarealty.com.`,
             },
             {
               title: '6. Third-Party Links',
@@ -66,7 +66,7 @@ export default function PrivacyPolicyPage() {
             },
             {
               title: '8. Contact Us',
-              body: `If you have any questions about this policy or how we handle your data, please contact us at:\n\nAkshathaa Ventures\nBangalore, Karnataka, India\nEmail: info@akshathaaventures.com\nPhone: +91 98765 43210`,
+              body: `If you have any questions about this policy or how we handle your data, please contact us at:\n\nUma Realty\nNo 570, Penthouse, Koramangala 3 Block, Bengaluru - 560034\nEmail: rahul@umarealty.com\nPhone: +91 98441 37927`,
             },
           ].map(section => (
             <div key={section.title}>

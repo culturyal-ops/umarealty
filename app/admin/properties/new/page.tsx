@@ -272,7 +272,7 @@ export default function NewPropertyPage() {
               value={formData.contact_phone}
               onChange={(e) => setFormData({...formData, contact_phone: e.target.value})}
               className="w-full px-4 py-4 bg-[#F5F0E8] border border-[#BFA16A] border-opacity-30 focus:outline-none focus:border-[#BFA16A]"
-              placeholder="+919876543210"
+              placeholder="+919844137927"
             />
           </div>
 

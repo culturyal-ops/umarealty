@@ -22,8 +22,8 @@ const outfit = Outfit({
 });
 
 export const metadata: Metadata = {
-  title: "Akshathaa Ventures - Premium Properties in Bangalore",
-  description: "Find your dream property in Bangalore with Akshathaa Ventures. Flats, Villas, Plots, and Commercial spaces.",
+  title: "Uma Realty - Premium Properties in Bangalore",
+  description: "Find your dream property in Bangalore with Uma Realty. High-end residential, luxury rentals, commercial leasing, and land parcel deals.",
 };
 
 export default function RootLayout({

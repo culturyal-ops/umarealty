@@ -17,11 +17,11 @@ export default function Footer() {
           <div style={{ gridColumn: 'span 12' }} className="lg:col-span-4">
             <div style={{ gridColumn: '1 / 5' }}>
               <div style={{ marginBottom: 24 }}>
-                <div style={{ fontFamily: 'var(--font-heading)', fontSize: 26, fontWeight: 500, color: 'var(--cream)', letterSpacing: '-0.01em', marginBottom: 4 }}>Akshathaa</div>
-                <div style={{ fontFamily: 'var(--font-body)', fontSize: 9, fontWeight: 600, letterSpacing: '0.25em', textTransform: 'uppercase', color: 'var(--gold)' }}>Ventures Â· Premium Real Estate</div>
+                <div style={{ fontFamily: 'var(--font-heading)', fontSize: 26, fontWeight: 500, color: 'var(--cream)', letterSpacing: '-0.01em', marginBottom: 4 }}>Uma</div>
+                <div style={{ fontFamily: 'var(--font-body)', fontSize: 9, fontWeight: 600, letterSpacing: '0.25em', textTransform: 'uppercase', color: 'var(--gold)' }}>Realty · Premium Real Estate</div>
               </div>
               <p style={{ fontFamily: 'var(--font-body)', fontSize: 14, lineHeight: 1.75, color: 'rgba(248,245,240,0.45)', maxWidth: 300 }}>
-                Bangalore's trusted partner for premium residential and commercial properties. Curated for those who demand the finest.
+                Bangalore's trusted partner for high-end residential sales, luxury rentals, commercial leasing, and land parcel deals. In strategic partnership with IBC.
               </p>
               <div style={{ display: 'flex', gap: 16, marginTop: 28 }}>
                 {['IG', 'FB', 'YT'].map((label, i) => (
@@ -68,9 +68,9 @@ export default function Footer() {
             <p style={{ fontFamily: 'var(--font-body)', fontSize: 10, fontWeight: 700, letterSpacing: '0.18em', textTransform: 'uppercase', color: 'var(--gold)', marginBottom: 24 }}>Contact</p>
             <div style={{ display: 'flex', flexDirection: 'column', gap: 18 }}>
               {[
-                { Icon: Phone, text: '+91 98765 43210', href: 'tel:+919876543210' },
-                { Icon: Mail, text: 'info@akshathaaventures.com', href: 'mailto:info@akshathaaventures.com' },
-                { Icon: MapPin, text: 'Bangalore, Karnataka, India', href: undefined },
+                { Icon: Phone, text: '+91 98441 37927', href: 'tel:+919844137927' },
+                { Icon: Mail, text: 'rahul@umarealty.com', href: 'mailto:rahul@umarealty.com' },
+                { Icon: MapPin, text: 'No 570, Penthouse, Koramangala 3 Block, Bengaluru - 560034', href: undefined },
               ].map(({ Icon, text, href }) => (
                 <div key={text} style={{ display: 'flex', alignItems: 'flex-start', gap: 12 }}>
                   <Icon size={14} strokeWidth={1.5} style={{ color: 'var(--gold)', flexShrink: 0, marginTop: 2 }} />
@@ -105,7 +105,7 @@ export default function Footer() {
         {/* Bottom bar */}
         <div style={{ display: 'flex', flexWrap: 'wrap', justifyContent: 'space-between', alignItems: 'center', gap: 16, padding: '24px 0' }}>
           <p style={{ fontFamily: 'var(--font-body)', fontSize: 12, color: 'rgba(248,245,240,0.25)' }}>
-            &copy; {year} Akshathaa Ventures. All rights reserved.
+            &copy; {year} Uma Realty. All rights reserved.
           </p>
           <div style={{ display: 'flex', gap: 24 }}>
             {['Privacy Policy', 'Cookie Policy', 'RERA Compliance'].map(l => {

@@ -19,7 +19,7 @@ export default function AboutPage() {
         <div className="absolute inset-0 z-0">
           <img
             src="https://images.unsplash.com/photo-1600607687644-c7171b42498f?w=1920&q=80"
-            alt="Akshathaa Ventures"
+            alt="Uma Realty"
             className="w-full h-full object-cover"
           />
           <div className="absolute inset-0" style={{ background: 'linear-gradient(135deg, rgba(10,10,10,0.88) 0%, rgba(10,10,10,0.45) 100%)' }} />
@@ -68,7 +68,7 @@ export default function AboutPage() {
             <AnimateIn direction="up" delay={0.3}>
               <div style={{ display: 'flex', flexDirection: 'column', gap: 24 }}>
                 <p style={{ fontFamily: 'Outfit, sans-serif', fontSize: 17, lineHeight: 1.75, color: 'var(--slate)' }}>
-                  Akshathaa Ventures was founded with a singular purpose: to make premium real estate accessible, transparent, and rewarding for every client. Over a decade, we have grown from a boutique consultancy into one of Bangalore's most trusted property firms.
+                  Uma Realty was founded with a singular purpose: to make premium real estate accessible, transparent, and rewarding for every client. We have grown into one of Bangalore's most trusted firms for high-end residential sales, luxury rentals, commercial leasing, and land parcel deals.
                 </p>
                 <p style={{ fontFamily: 'Outfit, sans-serif', fontSize: 17, lineHeight: 1.75, color: 'var(--slate)' }}>
                   Our team combines deep local knowledge with a rigorous approach to due diligence, ensuring that every property we present meets our exacting standards for quality, legality, and long-term value.
