@@ -1,13 +1,17 @@
 'use client';
 
-import { useEffect, useRef } from 'react';
+import { useEffect, useRef, useState } from 'react';
 
 export default function CursorGlow() {
   const glowRef = useRef<HTMLDivElement>(null);
+  const [isTouch, setIsTouch] = useState(false);
 
   useEffect(() => {
+    // Hide on touch devices
+    setIsTouch('ontouchstart' in window || navigator.maxTouchPoints > 0);
+    
     const el = glowRef.current;
-    if (!el) return;
+    if (!el || isTouch) return;
 
     let raf: number;
     let mx = -200, my = -200;
@@ -31,7 +35,9 @@ export default function CursorGlow() {
       window.removeEventListener('mousemove', onMove);
       cancelAnimationFrame(raf);
     };
-  }, []);
+  }, [isTouch]);
+
+  if (isTouch) return null;
 
   return (
     <div

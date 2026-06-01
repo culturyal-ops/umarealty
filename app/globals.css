@@ -457,3 +457,86 @@ body::before {
 .text-title   { font-family: var(--font-heading); font-size: clamp(22px, 2.5vw, 32px); font-weight: 400; line-height: 1.2;  letter-spacing: -0.01em; }
 .text-lead    { font-family: var(--font-body); font-size: clamp(15px, 1.2vw, 17px); font-weight: 400; line-height: 1.75; color: var(--stone); }
 .text-gold-gradient { background: linear-gradient(120deg, var(--gold-light) 0%, var(--gold) 50%, var(--gold-dark) 100%); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text; }
+
+/* ─── MOBILE OPTIMIZATIONS ───────────────────────────────────────────── */
+@media (max-width: 768px) {
+  /* Reduce blur on mobile for performance */
+  .glass, .glass-card {
+    backdrop-filter: blur(16px) saturate(1.4);
+    -webkit-backdrop-filter: blur(16px) saturate(1.4);
+  }
+  .glass-dark {
+    backdrop-filter: blur(20px) saturate(1.4);
+    -webkit-backdrop-filter: blur(20px) saturate(1.4);
+  }
+  
+  /* Reduce noise opacity on mobile */
+  body::before { opacity: 0.015; }
+  
+  /* Simplify shadows on mobile */
+  .prop-card:hover {
+    box-shadow: 0 16px 40px rgba(10,10,10,0.14);
+    transform: translateY(-4px);
+  }
+  .glass-card:hover {
+    box-shadow: 0 12px 40px rgba(10,10,10,0.12);
+    transform: translateY(-4px);
+  }
+  
+  /* Disable shimmer border animation on mobile */
+  .shimmer-border::before { display: none; }
+  
+  /* Reduce glow effects on mobile */
+  .glow-gold { box-shadow: 0 4px 20px rgba(201,169,110,0.2); }
+  .glow-text-gold { text-shadow: 0 0 20px rgba(201,169,110,0.3); }
+  
+  /* Simplify button effects */
+  .btn::after { display: none; }
+  
+  /* Reduce ambient glow */
+  .ambient-glow::before {
+    width: 400px;
+    height: 200px;
+    opacity: 0.6;
+  }
+  
+  /* Optimize property card images */
+  .prop-card:hover img { transform: scale(1.03); }
+  
+  /* Reduce animation complexity */
+  .gold-pulse { animation: none; box-shadow: var(--shadow-gold); }
+  .float-y { animation: none; }
+}
+
+/* Touch device optimizations */
+@media (hover: none) and (pointer: coarse) {
+  /* Remove hover effects on touch */
+  .btn:hover::after { transform: translateX(-100%); }
+  
+  /* Simplify touch interactions */
+  .prop-card:active {
+    transform: scale(0.98);
+    transition: transform 0.1s ease;
+  }
+  .btn:active {
+    transform: scale(0.96);
+  }
+}
+
+/* Small mobile screens */
+@media (max-width: 480px) {
+  /* Further reduce blur */
+  .glass, .glass-card, .glass-dark {
+    backdrop-filter: blur(12px) saturate(1.2);
+    -webkit-backdrop-filter: blur(12px) saturate(1.2);
+  }
+  
+  /* Reduce spacing */
+  :root {
+    --gutter: clamp(16px, 4vw, 24px);
+  }
+  
+  /* Simplify scrollbar */
+  ::-webkit-scrollbar { width: 3px; }
+  ::-webkit-scrollbar-thumb { box-shadow: none; }
+}

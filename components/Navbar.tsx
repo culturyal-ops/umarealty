@@ -42,9 +42,9 @@ export default function Navbar() {
         style={{
           position: 'fixed', top: 0, left: 0, right: 0, zIndex: 50,
           transition: 'background 0.5s ease, border-color 0.5s ease, box-shadow 0.5s ease, backdrop-filter 0.5s ease',
-          background: solid ? 'rgba(248,245,240,0.82)' : 'transparent',
-          backdropFilter: solid ? 'blur(28px) saturate(1.8)' : 'none',
-          WebkitBackdropFilter: solid ? 'blur(28px) saturate(1.8)' : 'none',
+          background: solid ? 'rgba(248,245,240,0.85)' : 'transparent',
+          backdropFilter: solid ? 'blur(20px) saturate(1.6)' : 'none',
+          WebkitBackdropFilter: solid ? 'blur(20px) saturate(1.6)' : 'none',
           borderBottom: solid ? '1px solid rgba(201,169,110,0.18)' : '1px solid transparent',
           boxShadow: solid ? '0 4px 32px rgba(10,10,10,0.06), inset 0 -1px 0 rgba(201,169,110,0.1)' : 'none',
         }}
@@ -157,7 +157,7 @@ export default function Navbar() {
             animate={{ opacity: 1 }}
             exit={{ opacity: 0 }}
             transition={{ duration: 0.3 }}
-            style={{ position: 'fixed', inset: 0, zIndex: 100, background: 'rgba(10,10,10,0.96)', backdropFilter: 'blur(32px) saturate(1.4)', WebkitBackdropFilter: 'blur(32px) saturate(1.4)', display: 'flex', flexDirection: 'column' }}
+            style={{ position: 'fixed', inset: 0, zIndex: 100, background: 'rgba(10,10,10,0.96)', backdropFilter: 'blur(24px) saturate(1.3)', WebkitBackdropFilter: 'blur(24px) saturate(1.3)', display: 'flex', flexDirection: 'column' }}
           >
             {/* Overlay top bar */}
             <div style={{ height: 72, display: 'flex', alignItems: 'center', justifyContent: 'space-between', padding: '0 clamp(16px, 4vw, 32px)' }}>
