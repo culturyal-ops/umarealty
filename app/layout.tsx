@@ -4,6 +4,7 @@ import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 import WhatsAppButton from "@/components/WhatsAppButton";
 import CookieBanner from "@/components/CookieBanner";
+import CursorGlow from "@/components/CursorGlow";
 
 // Luxury fonts
 import { Cormorant_Garamond, Outfit } from 'next/font/google';
@@ -34,6 +35,7 @@ export default function RootLayout({
   return (
     <html lang="en" suppressHydrationWarning>
       <body className={`${cormorant.variable} ${outfit.variable}`}>
+        <CursorGlow />
         <Navbar />
         {children}
         <Footer />

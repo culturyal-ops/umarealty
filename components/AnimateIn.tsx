@@ -144,8 +144,32 @@ export function LuxuryReveal({
     transition: { duration: 0.65, delay: 0, ease: EASE },
   };
 
+  const glowAnim = {
+    initial: { opacity: 0, scale: 0.8 },
+    animate: inView ? { opacity: 1, scale: 1 } : {},
+    transition: { duration: 1.2, delay: 0.3, ease: EASE },
+  };
+
   return (
-    <div ref={ref} className={className} style={{ textAlign: center ? 'center' : 'left' }}>
+    <div ref={ref} className={className} style={{ textAlign: center ? 'center' : 'left', position: 'relative' }}>
+      {/* Ambient glow behind heading */}
+      <motion.div
+        {...glowAnim}
+        aria-hidden
+        style={{
+          position: 'absolute',
+          top: center ? '50%' : '40%',
+          left: '50%',
+          transform: 'translate(-50%, -50%)',
+          width: '400px',
+          height: '200px',
+          background: 'radial-gradient(ellipse, rgba(201,169,110,0.12) 0%, transparent 70%)',
+          pointerEvents: 'none',
+          zIndex: -1,
+          filter: 'blur(40px)',
+        }}
+      />
+
       {/* Gold line */}
       <motion.span
         {...lineAnim}
@@ -153,9 +177,10 @@ export function LuxuryReveal({
           display: 'block',
           width: 28,
           height: 1,
-          background: 'var(--gold)',
+          background: 'linear-gradient(90deg, var(--gold), var(--gold-light))',
           marginBottom: 16,
           transformOrigin: center ? 'center' : 'left',
+          boxShadow: '0 0 8px rgba(201,169,110,0.6)',
           ...(center ? { margin: '0 auto 16px' } : {}),
         }}
       />

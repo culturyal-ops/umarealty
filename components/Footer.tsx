@@ -7,8 +7,8 @@ export default function Footer() {
   const year = new Date().getFullYear();
   return (
     <footer style={{ background: 'var(--black)', color: 'var(--cream)' }}>
-      {/* Gold top line */}
-      <div style={{ height: 1, background: 'linear-gradient(90deg, transparent, var(--gold) 30%, var(--gold) 70%, transparent)' }} />
+      {/* Gold top line with glow */}
+      <div style={{ height: 1, background: 'linear-gradient(90deg, transparent, var(--gold) 30%, var(--gold) 70%, transparent)', boxShadow: '0 0 20px rgba(201,169,110,0.5), 0 0 60px rgba(201,169,110,0.15)' }} />
 
       <div style={{ maxWidth: 'var(--max-w)', margin: '0 auto', padding: '80px var(--gutter) 0' }}>
         <div style={{ display: 'grid', gridTemplateColumns: 'repeat(12, 1fr)', gap: 32, paddingBottom: 64, borderBottom: '1px solid rgba(255,255,255,0.06)' }}>
@@ -91,7 +91,10 @@ export default function Footer() {
             <div style={{ marginTop: 32 }}>
               <p style={{ fontFamily: 'var(--font-body)', fontSize: 12, color: 'rgba(248,245,240,0.4)', marginBottom: 12 }}>Get exclusive listings in your inbox</p>
               <div style={{ display: 'flex', gap: 0 }}>
-                <input type="email" placeholder="Your email" style={{ flex: 1, padding: '11px 14px', background: 'rgba(255,255,255,0.05)', border: '1px solid rgba(255,255,255,0.1)', borderRight: 'none', color: 'var(--cream)', fontFamily: 'var(--font-body)', fontSize: 13, outline: 'none' }} />
+                <input type="email" placeholder="Your email" style={{ flex: 1, padding: '11px 14px', background: 'rgba(255,255,255,0.06)', backdropFilter: 'blur(8px)', border: '1px solid rgba(201,169,110,0.2)', borderRight: 'none', color: 'var(--cream)', fontFamily: 'var(--font-body)', fontSize: 13, outline: 'none', transition: 'border-color 0.3s ease, background 0.3s ease' }}
+                  onFocus={e => { e.currentTarget.style.background = 'rgba(255,255,255,0.1)'; e.currentTarget.style.borderColor = 'rgba(201,169,110,0.5)'; }}
+                  onBlur={e => { e.currentTarget.style.background = 'rgba(255,255,255,0.06)'; e.currentTarget.style.borderColor = 'rgba(201,169,110,0.2)'; }}
+                />
                 <button style={{ padding: '11px 20px', background: 'var(--gold)', border: 'none', color: 'var(--black)', fontFamily: 'var(--font-body)', fontSize: 11, fontWeight: 700, letterSpacing: '0.1em', textTransform: 'uppercase', cursor: 'pointer', flexShrink: 0, transition: 'background 0.2s ease' }}
                   onMouseEnter={e => (e.currentTarget.style.background = 'var(--gold-dark)')}
                   onMouseLeave={e => (e.currentTarget.style.background = 'var(--gold)')}>
